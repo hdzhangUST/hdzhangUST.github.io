@@ -12,6 +12,14 @@
     <link rel="icon" href="static/images/site-logo.png">
     <link rel="stylesheet" href="static/css/style.css">
     <link rel="stylesheet" href="static/css/publications.css">
+    <style>
+      @media (max-width: 600px) {
+        .news-item.has-coverage { flex-wrap: wrap; gap: 3px 8px; }
+        .news-item.has-coverage .news-text { flex-basis: 100%; }
+      }
+      #news { scroll-margin-top: 5rem; }
+    </style>
+
 </head>
 <body>
     <nav class="nav">
@@ -91,7 +99,7 @@
   <p style="line-height:1.8;font-size:0.95rem;">I am currently an Associate Professor in Computer Science and Software Engineering,
 Associate Head of Software Engineering Department, College of Computer Science and
 Software Engineering, Shenzhen University, China. I also serve as a Guest Research Professor
-  at the <a href="https://www.isa.cas.cn/" target="_blank" rel="noopener">Institute of Subtropical Agriculture, Chinese Academy of Sciences</a>. I received my Ph.D. degree in
+at the <a href="https://www.isa.cas.cn/" target="_blank" rel="noopener">Institute of Subtropical Agriculture, Chinese Academy of Sciences</a>. I received my Ph.D. degree in
 Computer Science from CSE of Hong Kong University of Science and Technology in 2016,
 supervised by Prof. Fangzhen Lin. Before that, I received my B.S. in Computer Science
 from University of Science and Technology of China in 2009. At HKUST, I held a postdoctoral fellowship in Industrial Engineering and Decision Analytics and taught as a guest lecturer in Computer Science and Engineering.
@@ -123,62 +131,118 @@ My research brings knowledge representation and reasoning into deep learning and
 
 
 
-<section class="section">
+<section id="news" class="section">
   <h2>Recent News</h2>
   <div class="news-list">
-<div class="news-item">
-<span class="news-date">2026.11</span>
-
-<span class="news-text">Our study on using reinforcement learning to relocate livestock and reduce nitrogen pollution has been accepted by <b>Nature Food</b>. I share first authorship with Xiangwen Fan, Jianghao Wang and Zhaohai Bai.</span>
+    
+    <div class="news-item has-coverage">
+      <span class="news-date">2026.12</span>
+      <span class="news-icon" aria-hidden="true">📌</span>
+      <div class="news-text" style="min-width:0">
+          <strong>An AI class at Shekou Market</strong><br>
+          On December 1, three tools built with vendors went into use at Shekou Market in Shenzhen. Yang Xuan and I advised computing and communication students in Shenzhen University’s joint program with Tencent. Vendors can dictate a price sign over a telephone handset and print it in their own handwriting. Shoppers can weigh several ingredients in turn and get a recipe for the whole basket. Vendors can also send a poster from their phones to a previously idle stall screen for display after market staff approve it. CCTV News and Tencent Education covered the project.
+          
+<div style="display:flex;flex-wrap:wrap;gap:14px;margin:12px 0">
+  
+  <figure style="flex:1 1 240px;min-width:0;margin:0">
+    <video controls playsinline preload="none" aria-label="CCTV News · CCTV-4 broadcast" poster="static/media/shekou/cctv4.jpg" src="static/media/shekou/cctv4.mp4" style="display:block;width:100%;height:clamp(190px,38vw,300px);object-fit:contain;background:#171717;border-radius:4px"></video>
+    <figcaption style="margin-top:6px;line-height:1.5">
+      <strong>CCTV News · CCTV-4 broadcast</strong><br>
+      <a href="https://weixin.qq.com/sph/AXNMTrbzCt" target="_blank" rel="noopener">Watch the CCTV News short on WeChat</a>
+    </figcaption>
+    
+    <details><summary style="cursor:pointer">Scan to watch the short</summary>
+      <img width="150" height="150" src="static/media/shekou/cctv-short-qr.png" alt="QR code for the CCTV News short on WeChat" style="display:block;max-width:100%;height:auto">
+    </details>
+    
+  </figure>
+  
+  <figure style="flex:1 1 240px;min-width:0;margin:0">
+    <video controls playsinline preload="none" aria-label="Tencent Education · Bringing WorkBuddy to the market" poster="static/media/shekou/tencent-education.jpg" src="static/media/shekou/tencent-education.mp4" style="display:block;width:100%;height:clamp(190px,38vw,300px);object-fit:contain;background:#171717;border-radius:4px"></video>
+    <figcaption style="margin-top:6px;line-height:1.5">
+      <strong>Tencent Education · Bringing WorkBuddy to the market</strong><br>
+      <a href="https://weixin.qq.com/sph/AE9XBVp72Q" target="_blank" rel="noopener">Open the original on Tencent Education’s WeChat channel</a>
+    </figcaption>
+    
+  </figure>
+  
 </div>
-<div class="news-item">
-      <span class="news-date">2026.11</span>
-      <span class="news-text">I received a 2027 <b>Guangdong Natural Science Foundation</b> General Program grant to study trustworthy lifelong neuro-symbolic reinforcement learning with explicit knowledge.</span>
+<a style="display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px;border-top:1px solid #ccc;padding:10px 0" href="https://mp.weixin.qq.com/s/q305K1Q9V1oi0cZe5e4flQ" target="_blank" rel="noopener">
+  <img src="static/media/shekou/price-sign.jpg" alt="A vendor makes an oyster price sign with the telephone handset" loading="lazy" style="width:92px;max-width:100%;height:67px;object-fit:cover;border-radius:3px">
+  <span style="flex:1 1 160px"><strong>AI at Shekou Market</strong><br>Read the illustrated article on WeChat (Chinese) ↗</span>
+</a>
+
+        </div>
     </div>
-<div class="news-item">
-<span class="news-date">2026.11</span>
-
-<span class="news-text">Appointed as a <b>Guest Research Professor</b> at the <b><a href="https://www.isa.cas.cn/" target="_blank" rel="noopener">Institute of Subtropical Agriculture, Chinese Academy of Sciences</a></b>.</span>
-</div>
+    
+    <div class="news-item">
+      <span class="news-date">2026.11</span>
+      <span class="news-icon" aria-hidden="true">📄</span>
+      <div class="news-text" style="min-width:0">
+          
+          Our study on using reinforcement learning to relocate livestock and reduce nitrogen pollution has been accepted by <b>Nature Food</b>. I share first authorship with Xiangwen Fan, Jianghao Wang and Zhaohai Bai.
+          
+        </div>
+    </div>
+    
+    <div class="news-item">
+      <span class="news-date">2026.11</span>
+      <span class="news-icon" aria-hidden="true">🏆</span>
+      <div class="news-text" style="min-width:0">
+          
+          I received a 2027 <b>Guangdong Natural Science Foundation</b> General Program grant to study trustworthy lifelong neuro-symbolic reinforcement learning with explicit knowledge.
+          
+        </div>
+    </div>
+    
+    <div class="news-item">
+      <span class="news-date">2026.11</span>
+      <span class="news-icon" aria-hidden="true">📌</span>
+      <div class="news-text" style="min-width:0">
+          
+          Appointed as a <b>Guest Research Professor</b> at the <b><a href="https://www.isa.cas.cn/" target="_blank" rel="noopener">Institute of Subtropical Agriculture, Chinese Academy of Sciences</a></b>.
+          
+        </div>
+    </div>
     
     <div class="news-item">
       <span class="news-date">2026.9</span>
-      <span class="news-text"><b>Recruiting (2026 intake):</b> I still have graduate student openings for the 2026 cohort. Students interested in <b>LLM agents</b>, <b>embodied AI</b>, <b>reinforcement learning</b>, or <b>AI4Science</b> are very welcome to <a href="mailto:hdzhang@szu.edu.cn">get in touch</a>!</span>
+      <span class="news-icon news-icon--recruit" aria-hidden="true">📣</span>
+      <div class="news-text" style="min-width:0">
+          
+          <b>Recruiting (2026 intake):</b> I still have graduate student openings for the 2026 cohort. Students interested in <b>LLM agents</b>, <b>embodied AI</b>, <b>reinforcement learning</b>, or <b>AI4Science</b> are very welcome to <a href="mailto:hdzhang@szu.edu.cn">get in touch</a>!
+          
+        </div>
     </div>
-
+    
     <div class="news-item">
       <span class="news-date">2026.9</span>
-      <span class="news-text">Our paper on natural language queries for NoSQL databases has been accepted by <b>ICDE 2027</b>!</span>
+      <span class="news-icon" aria-hidden="true">📄</span>
+      <div class="news-text" style="min-width:0">
+          
+          Our paper on natural language queries for NoSQL databases has been accepted by <b>ICDE 2027</b>!
+          
+        </div>
     </div>
     
     <div class="news-item">
       <span class="news-date">2026.5</span>
-      <span class="news-text">Two papers accepted by <b>KDD</b> 2026 and two papers accepted by <b>IJCAI-ECAI</b> 2026!</span>
+      <span class="news-icon" aria-hidden="true">📄</span>
+      <div class="news-text" style="min-width:0">
+          
+          Two papers accepted by <b>KDD</b> 2026 and two papers accepted by <b>IJCAI-ECAI</b> 2026!
+          
+        </div>
     </div>
     
     <div class="news-item">
       <span class="news-date">2026.2</span>
-      <span class="news-text">A paper we co-authored with Professor <a href="https://hjxy.nju.edu.cn/szdw/hjghyglx/js/20240119/i259453.html">Lin Ma</a>'s team at Nanjing University has been accepted by <b>Nature Food</b>!</span>
-    </div>
-    
-    <div class="news-item">
-      <span class="news-date">2025.4</span>
-      <span class="news-text">Three full papers and one demo paper have been accepted by <b>IJCAI</b> 2025!</span>
-    </div>
-    
-    <div class="news-item">
-      <span class="news-date">2025.4</span>
-      <span class="news-text">Two full papers and one demo paper have been accepted by <b>ICDE</b> 2025</span>
-    </div>
-    
-    <div class="news-item">
-      <span class="news-date">2025.1</span>
-      <span class="news-text">Received Distinguished Department Head Award, CSSE, Shenzhen University (深圳大学卓越系主任)</span>
-    </div>
-    
-    <div class="news-item">
-      <span class="news-date">2024.12</span>
-      <span class="news-text">Invited to serve as an Area Chair for <b>IJCAI</b> 2025</span>
+      <span class="news-icon" aria-hidden="true">📄</span>
+      <div class="news-text" style="min-width:0">
+          
+          A paper we co-authored with Professor <a href="https://hjxy.nju.edu.cn/szdw/hjghyglx/js/20240119/i259453.html">Lin Ma</a>'s team at Nanjing University has been accepted by <b>Nature Food</b>!
+          
+        </div>
     </div>
     
   </div>
@@ -186,165 +250,365 @@ My research brings knowledge representation and reasoning into deep learning and
   <details>
     <summary>Earlier news...</summary>
     <div class="news-list">
-
+      
+      <div class="news-item">
+        <span class="news-date">2025.4</span>
+        <span class="news-icon" aria-hidden="true">📄</span>
+        <div class="news-text" style="min-width:0">
+          
+          Three full papers and one demo paper have been accepted by <b>IJCAI</b> 2025!
+          
+        </div>
+      </div>
+      
+      <div class="news-item">
+        <span class="news-date">2025.4</span>
+        <span class="news-icon" aria-hidden="true">📄</span>
+        <div class="news-text" style="min-width:0">
+          
+          Two full papers and one demo paper have been accepted by <b>ICDE</b> 2025
+          
+        </div>
+      </div>
+      
+      <div class="news-item">
+        <span class="news-date">2025.1</span>
+        <span class="news-icon" aria-hidden="true">🏆</span>
+        <div class="news-text" style="min-width:0">
+          
+          Received Distinguished Department Head Award, CSSE, Shenzhen University (深圳大学卓越系主任)
+          
+        </div>
+      </div>
+      
+      <div class="news-item">
+        <span class="news-date">2024.12</span>
+        <span class="news-icon" aria-hidden="true">📌</span>
+        <div class="news-text" style="min-width:0">
+          
+          Invited to serve as an Area Chair for <b>IJCAI</b> 2025
+          
+        </div>
+      </div>
+      
       <div class="news-item">
         <span class="news-date">2024.11</span>
-        <span class="news-text">Our paper Towards Robustness of Text-to-Visualization Translation against Lexical and Phrasal Variability has been accepted by <b>ICDE</b> 2025</span>
+        <span class="news-icon" aria-hidden="true">📄</span>
+        <div class="news-text" style="min-width:0">
+          
+          Our paper Towards Robustness of Text-to-Visualization Translation against Lexical and Phrasal Variability has been accepted by <b>ICDE</b> 2025
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2024.10</span>
-        <span class="news-text">Received First Prize of Science and Technology Award of Guangdong Artificial Intelligence Industry Association (广东省人工智能产业协会科学技术奖一等奖)</span>
+        <span class="news-icon" aria-hidden="true">🏆</span>
+        <div class="news-text" style="min-width:0">
+          
+          Received First Prize of Science and Technology Award of Guangdong Artificial Intelligence Industry Association (广东省人工智能产业协会科学技术奖一等奖)
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2024.10</span>
-        <span class="news-text">Received First Prize for the Outstanding Speaker of the "Famous Teacher Lecture Series" at Shenzhen University (深圳大学"名师讲座"优秀主讲人一等奖)</span>
+        <span class="news-icon" aria-hidden="true">🏆</span>
+        <div class="news-text" style="min-width:0">
+          
+          Received First Prize for the Outstanding Speaker of the "Famous Teacher Lecture Series" at Shenzhen University (深圳大学"名师讲座"优秀主讲人一等奖)
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2023.12</span>
-        <span class="news-text">Received Tencent Outstanding Teacher Award (腾讯益友奖)</span>
+        <span class="news-icon" aria-hidden="true">🏆</span>
+        <div class="news-text" style="min-width:0">
+          
+          Received Tencent Outstanding Teacher Award (腾讯益友奖)
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2023.12</span>
-        <span class="news-text">Our Demo of FeVisQA, Free-Form Question Answering over Data Visualization, has been accepted by <b>ICDE</b> 2024 Demo Track</span>
+        <span class="news-icon" aria-hidden="true">📄</span>
+        <div class="news-text" style="min-width:0">
+          
+          Our Demo of FeVisQA, Free-Form Question Answering over Data Visualization, has been accepted by <b>ICDE</b> 2024 Demo Track
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2023.11</span>
-        <span class="news-text">Invited to serve as a session chair for <b>BIBM</b> 2023</span>
+        <span class="news-icon" aria-hidden="true">📌</span>
+        <div class="news-text" style="min-width:0">
+          
+          Invited to serve as a session chair for <b>BIBM</b> 2023
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2023.10</span>
-        <span class="news-text">Received Second Prize for the Outstanding Speaker of the "Famous Scholars Visiting Middle Schools" Program (深圳大学"名师进中学"优秀主讲人二等奖)</span>
+        <span class="news-icon" aria-hidden="true">🏆</span>
+        <div class="news-text" style="min-width:0">
+          
+          Received Second Prize for the Outstanding Speaker of the "Famous Scholars Visiting Middle Schools" Program (深圳大学"名师进中学"优秀主讲人二等奖)
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2023.10</span>
-        <span class="news-text">Our Paper, Integrating Automated Knowledge Extraction with Large Language Models for Explainable Medical Decision-Making, has been accepted by <b>BIBM</b> 2023</span>
+        <span class="news-icon" aria-hidden="true">📄</span>
+        <div class="news-text" style="min-width:0">
+          
+          Our Paper, Integrating Automated Knowledge Extraction with Large Language Models for Explainable Medical Decision-Making, has been accepted by <b>BIBM</b> 2023
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2023.7</span>
-        <span class="news-text">Invited to give a talk on the annual conference of South China Financial Executive Association (SCFEA), Shenzhen</span>
+        <span class="news-icon" aria-hidden="true">📌</span>
+        <div class="news-text" style="min-width:0">
+          
+          Invited to give a talk on the annual conference of South China Financial Executive Association (SCFEA), Shenzhen
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2023.4</span>
-        <span class="news-text">Invited to serve as a session chair for <b>ICDE</b> 2023</span>
+        <span class="news-icon" aria-hidden="true">📌</span>
+        <div class="news-text" style="min-width:0">
+          
+          Invited to serve as a session chair for <b>ICDE</b> 2023
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2023.4</span>
-        <span class="news-text">Invited to serve as a session chair for <b>AAAI</b> 2023</span>
+        <span class="news-icon" aria-hidden="true">📌</span>
+        <div class="news-text" style="min-width:0">
+          
+          Invited to serve as a session chair for <b>AAAI</b> 2023
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2022.11</span>
-        <span class="news-text">Our paper on hierarchical crowdsourcing for data labeling has been accepted by <b>ICDE</b> 2023</span>
+        <span class="news-icon" aria-hidden="true">📄</span>
+        <div class="news-text" style="min-width:0">
+          
+          Our paper on hierarchical crowdsourcing for data labeling has been accepted by <b>ICDE</b> 2023
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2022.11</span>
-        <span class="news-text">Received the Outstanding Teacher Award of Shenzhen University</span>
+        <span class="news-icon" aria-hidden="true">🏆</span>
+        <div class="news-text" style="min-width:0">
+          
+          Received the Outstanding Teacher Award of Shenzhen University
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2022.8</span>
-        <span class="news-text">Congratulations to Peirou Liang, Xiaofeng Tan and Minhan Chen in our group for the Second Prize of 15th National College Students Computer Design Competition (N4C Finals)</span>
+        <span class="news-icon" aria-hidden="true">🏆</span>
+        <div class="news-text" style="min-width:0">
+          
+          Congratulations to Peirou Liang, Xiaofeng Tan and Minhan Chen in our group for the Second Prize of 15th National College Students Computer Design Competition (N4C Finals)
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2022.5</span>
-        <span class="news-text">Congratulations to Peirou Liang, Chengwei He and Liangqiu Xiao in our group for Finalist Award in the Mathematical Contest in Modeling 2022</span>
+        <span class="news-icon" aria-hidden="true">🏆</span>
+        <div class="news-text" style="min-width:0">
+          
+          Congratulations to Peirou Liang, Chengwei He and Liangqiu Xiao in our group for Finalist Award in the Mathematical Contest in Modeling 2022
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2022</span>
-        <span class="news-text">Received second prize in the Shenzhen University round of the Teaching Innovation Competition</span>
+        <span class="news-icon" aria-hidden="true">🏆</span>
+        <div class="news-text" style="min-width:0">
+          
+          Received second prize in the Shenzhen University round of the Teaching Innovation Competition
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2021.12</span>
-        <span class="news-text">Our <a href="https://ojs.aaai.org/index.php/AAAI/article/view/21421">paper</a> on task-oriented dialog policy learning with contextual knowledge has been accepted by <b>AAAI</b> 2022 (acceptance rate 15%). <a href="https://github.com/ResearchGroupHdZhang/DPL_AAAI22">Code</a></span>
+        <span class="news-icon" aria-hidden="true">📄</span>
+        <div class="news-text" style="min-width:0">
+          
+          Our <a href="https://ojs.aaai.org/index.php/AAAI/article/view/21421">paper</a> on task-oriented dialog policy learning with contextual knowledge has been accepted by <b>AAAI</b> 2022 (acceptance rate 15%). <a href="https://github.com/ResearchGroupHdZhang/DPL_AAAI22">Code</a>
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2021.8</span>
-        <span class="news-text">Our paper on burstness-aware web search analysis has been accepted by <b>TKDE</b></span>
+        <span class="news-icon" aria-hidden="true">📄</span>
+        <div class="news-text" style="min-width:0">
+          
+          Our paper on burstness-aware web search analysis has been accepted by <b>TKDE</b>
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2021.7</span>
-        <span class="news-text">Invited to serve as a distinguished supervisor for HKUST One Million Dollar Entrepreneurship <a href="https://mp.weixin.qq.com/s/XFbXyrjN7QriaaXtfsDwzQ">Competition</a></span>
+        <span class="news-icon" aria-hidden="true">📌</span>
+        <div class="news-text" style="min-width:0">
+          
+          Invited to serve as a distinguished supervisor for HKUST One Million Dollar Entrepreneurship <a href="https://mp.weixin.qq.com/s/XFbXyrjN7QriaaXtfsDwzQ">Competition</a>
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2021.6</span>
-        <span class="news-text">Invited to serve as a local chair for <a href="https://iceci-conference.eai-conferences.org/2021/call-for-papers/">EAI ICECI 2021</a></span>
+        <span class="news-icon" aria-hidden="true">📌</span>
+        <div class="news-text" style="min-width:0">
+          
+          Invited to serve as a local chair for <a href="https://iceci-conference.eai-conferences.org/2021/call-for-papers/">EAI ICECI 2021</a>
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2021.5</span>
-        <span class="news-text">Our <a href="https://ieeexplore.ieee.org/abstract/document/9428574">paper</a> on crowd-aided best path selection has been accepted by <b>TKDE</b></span>
+        <span class="news-icon" aria-hidden="true">📄</span>
+        <div class="news-text" style="min-width:0">
+          
+          Our <a href="https://ieeexplore.ieee.org/abstract/document/9428574">paper</a> on crowd-aided best path selection has been accepted by <b>TKDE</b>
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2021.4</span>
-        <span class="news-text">Received the Outstanding Teaching Award of Shenzhen University</span>
+        <span class="news-icon" aria-hidden="true">🏆</span>
+        <div class="news-text" style="min-width:0">
+          
+          Received the Outstanding Teaching Award of Shenzhen University
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2021.1</span>
-        <span class="news-text">We won the 1st places of two tracks in the first Machine Automated IQ (MAIQ) Test Challenge at <b>IJCAI</b></span>
+        <span class="news-icon" aria-hidden="true">🏆</span>
+        <div class="news-text" style="min-width:0">
+          
+          We won the 1st places of two tracks in the first Machine Automated IQ (MAIQ) Test Challenge at <b>IJCAI</b>
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2021.1</span>
-        <span class="news-text">Our <a href="https://link.springer.com/chapter/10.1007%2F978-3-030-73194-6_33">paper</a> on adversarial driving style representation learning has been accepted by <b>DASFAA</b></span>
+        <span class="news-icon" aria-hidden="true">📄</span>
+        <div class="news-text" style="min-width:0">
+          
+          Our <a href="https://link.springer.com/chapter/10.1007%2F978-3-030-73194-6_33">paper</a> on adversarial driving style representation learning has been accepted by <b>DASFAA</b>
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2020.12</span>
-        <span class="news-text">Invited to give a talk entitled "Leveraging Human Intelligence in Machine Learning for NLP" on the 1st Macau Symposium on Linguistics, University of Macau, December 2020</span>
+        <span class="news-icon" aria-hidden="true">🎤</span>
+        <div class="news-text" style="min-width:0">
+          
+          Invited to give a talk entitled "Leveraging Human Intelligence in Machine Learning for NLP" on the 1st Macau Symposium on Linguistics, University of Macau, December 2020
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2020.11</span>
-        <span class="news-text">Invited to serve as a Senior Program Committee member for <b>IJCAI</b> 2021</span>
+        <span class="news-icon" aria-hidden="true">📌</span>
+        <div class="news-text" style="min-width:0">
+          
+          Invited to serve as a Senior Program Committee member for <b>IJCAI</b> 2021
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2020.9</span>
-        <span class="news-text">Our <a href="https://ieeexplore.ieee.org/document/9210063">paper</a> on cleaning uncertainty with crowdsourcing has been accepted by <b>TKDE</b></span>
+        <span class="news-icon" aria-hidden="true">📄</span>
+        <div class="news-text" style="min-width:0">
+          
+          Our <a href="https://ieeexplore.ieee.org/document/9210063">paper</a> on cleaning uncertainty with crowdsourcing has been accepted by <b>TKDE</b>
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2020.8</span>
-        <span class="news-text">Invited to serve on Program Committee of <b>AAAI</b> 2021, <b>EMNLP</b> 2021, <b>NeurIPS</b> 2021, and <b>ACL/IJCNLP</b> 2021</span>
+        <span class="news-icon" aria-hidden="true">📌</span>
+        <div class="news-text" style="min-width:0">
+          
+          Invited to serve on Program Committee of <b>AAAI</b> 2021, <b>EMNLP</b> 2021, <b>NeurIPS</b> 2021, and <b>ACL/IJCNLP</b> 2021
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2019.10</span>
-        <span class="news-text">Our paper on deep learning in game playing has been accepted by <b>AAAI</b> 2020</span>
+        <span class="news-icon" aria-hidden="true">📄</span>
+        <div class="news-text" style="min-width:0">
+          
+          Our paper on deep learning in game playing has been accepted by <b>AAAI</b> 2020
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2019.8</span>
-        <span class="news-text">Invited to serve on Program Committee of <b>AAAI</b> 2020, <b>IJCAI</b> 2020</span>
+        <span class="news-icon" aria-hidden="true">📌</span>
+        <div class="news-text" style="min-width:0">
+          
+          Invited to serve on Program Committee of <b>AAAI</b> 2020, <b>IJCAI</b> 2020
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2018.11</span>
-        <span class="news-text">Our paper on IQ tests for machine intelligence has been accepted by <b>IJCAI</b> 2019</span>
+        <span class="news-icon" aria-hidden="true">📄</span>
+        <div class="news-text" style="min-width:0">
+          
+          Our paper on IQ tests for machine intelligence has been accepted by <b>IJCAI</b> 2019
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2018.10</span>
-        <span class="news-text">Invited to serve on Program Committee of <b>AAAI</b> 2019, <b>IJCAI</b> 2019</span>
+        <span class="news-icon" aria-hidden="true">📌</span>
+        <div class="news-text" style="min-width:0">
+          
+          Invited to serve on Program Committee of <b>AAAI</b> 2019, <b>IJCAI</b> 2019
+          
+        </div>
       </div>
       
     </div>
@@ -1082,7 +1346,7 @@ My research brings knowledge representation and reasoning into deep learning and
     </main>
 
     <footer class="footer">
-        <p>&copy; 2026 Dr. Haodi Zhang | Last updated: 2026-11-26 | <a href="mailto:hdzhang@szu.edu.cn">hdzhang@szu.edu.cn</a></p>
+        <p>&copy; 2026 Dr. Haodi Zhang | Last updated: 2026-12-04 | <a href="mailto:hdzhang@szu.edu.cn">hdzhang@szu.edu.cn</a></p>
     </footer>
 
     <script>

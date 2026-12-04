@@ -12,6 +12,14 @@
     <link rel="icon" href="../static/images/site-logo.png">
     <link rel="stylesheet" href="../static/css/style.css">
     <link rel="stylesheet" href="../static/css/publications.css">
+    <style>
+      @media (max-width: 600px) {
+        .news-item.has-coverage { flex-wrap: wrap; gap: 3px 8px; }
+        .news-item.has-coverage .news-text { flex-basis: 100%; }
+      }
+      #news { scroll-margin-top: 5rem; }
+    </style>
+
 </head>
 <body>
     <nav class="nav">
@@ -89,7 +97,7 @@
 <section class="section" style="padding-top:1rem;">
   
   <p style="line-height:1.9;font-size:0.95rem;text-align:justify;text-indent:2em;">张昊迪，深圳大学计算机与软件学院副教授，软件工程系副系主任，香港科技大学（广州）兼职博导，
-  <a href="https://www.isa.cas.cn/" target="_blank" rel="noopener">中国科学院亚热带农业生态研究所</a>客座研究员，
+<a href="https://www.isa.cas.cn/" target="_blank" rel="noopener">中国科学院亚热带农业生态研究所</a>客座研究员，
 深圳市孔雀计划高层次人才。博士毕业于香港科技大学计算机系，本科毕业于中国科技大学计算机系。
 曾任香港科技大学工业工程与决策分析系博士后研究员、香港科技大学计算机系客座讲师。主要研究方向为
 人工智能、大数据、知识表示与推理、深度学习，以及人工智能在自然语言处理、游戏、医疗等领域的应用。
@@ -129,62 +137,118 @@ CCF 人工智能与模式识别专委委员、CCF 物联网专委委员。
 
 
 
-<section class="section">
+<section id="news" class="section">
   <h2>最新动态</h2>
   <div class="news-list">
-<div class="news-item">
-<span class="news-date">2026.11</span>
-
-<span class="news-text">我们利用强化学习优化畜牧业空间布局、减少氮污染的研究获 <b>Nature Food</b> 接收。我为共同第一作者。</span>
+    
+    <div class="news-item has-coverage">
+      <span class="news-date">2026.12</span>
+      <span class="news-icon" aria-hidden="true">📌</span>
+      <div class="news-text" style="min-width:0">
+          <strong>把 AI 实践课搬进蛇口市场</strong><br>
+          12 月 1 日，深圳蛇口市场用上了深大学生和摊主一起打磨的三项工具。我与杨烜老师共同指导计算机与软件学院腾班和传播学院传腾班的同学走进档口。摊主拿起听筒，说出品名和价格就能打印价签，还能保留自己的手写字体。街坊把几样食材依次放上公平秤，就能找到适合这一篮菜的做法。商户从手机提交当天的海报，经市场审核后，闲置的档口屏又亮了起来。央视新闻和腾讯教育记录了这堂实践课。
+          
+<div style="display:flex;flex-wrap:wrap;gap:14px;margin:12px 0">
+  
+  <figure style="flex:1 1 240px;min-width:0;margin:0">
+    <video controls playsinline preload="none" aria-label="央视新闻 · CCTV-4 电视报道" poster="../static/media/shekou/cctv4.jpg" src="../static/media/shekou/cctv4.mp4" style="display:block;width:100%;height:clamp(190px,38vw,300px);object-fit:contain;background:#171717;border-radius:4px"></video>
+    <figcaption style="margin-top:6px;line-height:1.5">
+      <strong>央视新闻 · CCTV-4 电视报道</strong><br>
+      <a href="https://weixin.qq.com/sph/AXNMTrbzCt" target="_blank" rel="noopener">观看央视新闻视频号短片</a>
+    </figcaption>
+    
+    <details><summary style="cursor:pointer">微信扫码看短片</summary>
+      <img width="150" height="150" src="../static/media/shekou/cctv-short-qr.png" alt="央视新闻视频号短片二维码" style="display:block;max-width:100%;height:auto">
+    </details>
+    
+  </figure>
+  
+  <figure style="flex:1 1 240px;min-width:0;margin:0">
+    <video controls playsinline preload="none" aria-label="腾讯教育 · 把 WorkBuddy 带进菜市场" poster="../static/media/shekou/tencent-education.jpg" src="../static/media/shekou/tencent-education.mp4" style="display:block;width:100%;height:clamp(190px,38vw,300px);object-fit:contain;background:#171717;border-radius:4px"></video>
+    <figcaption style="margin-top:6px;line-height:1.5">
+      <strong>腾讯教育 · 把 WorkBuddy 带进菜市场</strong><br>
+      <a href="https://weixin.qq.com/sph/AE9XBVp72Q" target="_blank" rel="noopener">在微信打开腾讯教育原片</a>
+    </figcaption>
+    
+  </figure>
+  
 </div>
-<div class="news-item">
-      <span class="news-date">2026.11</span>
-      <span class="news-text">我主持的“显式知识驱动的可信终身神经符号强化学习方法研究”获<b>2027 年度广东省自然科学基金面上项目</b>资助。</span>
+<a style="display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px;border-top:1px solid #ccc;padding:10px 0" href="https://mp.weixin.qq.com/s/q305K1Q9V1oi0cZe5e4flQ" target="_blank" rel="noopener">
+  <img src="../static/media/shekou/price-sign.jpg" alt="摊主用听筒制作生蚝价签" loading="lazy" style="width:92px;max-width:100%;height:67px;object-fit:cover;border-radius:3px">
+  <span style="flex:1 1 160px"><strong>蛇口市场 AI 改造</strong><br>阅读微信图文报道 ↗</span>
+</a>
+
+        </div>
     </div>
-<div class="news-item">
-<span class="news-date">2026.11</span>
-
-<span class="news-text">受聘为<b><a href="https://www.isa.cas.cn/" target="_blank" rel="noopener">中国科学院亚热带农业生态研究所</a>客座研究员</b>。</span>
-</div>
+    
+    <div class="news-item">
+      <span class="news-date">2026.11</span>
+      <span class="news-icon" aria-hidden="true">📄</span>
+      <div class="news-text" style="min-width:0">
+          
+          我们利用强化学习优化畜牧业空间布局、减少氮污染的研究获 <b>Nature Food</b> 接收。我为共同第一作者。
+          
+        </div>
+    </div>
+    
+    <div class="news-item">
+      <span class="news-date">2026.11</span>
+      <span class="news-icon" aria-hidden="true">🏆</span>
+      <div class="news-text" style="min-width:0">
+          
+          我主持的“显式知识驱动的可信终身神经符号强化学习方法研究”获<b>2027 年度广东省自然科学基金面上项目</b>资助。
+          
+        </div>
+    </div>
+    
+    <div class="news-item">
+      <span class="news-date">2026.11</span>
+      <span class="news-icon" aria-hidden="true">📌</span>
+      <div class="news-text" style="min-width:0">
+          
+          受聘为<b><a href="https://www.isa.cas.cn/" target="_blank" rel="noopener">中国科学院亚热带农业生态研究所</a>客座研究员</b>。
+          
+        </div>
+    </div>
     
     <div class="news-item">
       <span class="news-date">2026.9</span>
-      <span class="news-text"><b>招生（2026 级）：</b>目前仍有 2026 级研究生名额，欢迎对<b>智能体</b>、<b>具身智能</b>、<b>强化学习</b>、<b>AI4Science</b> 感兴趣的同学<a href="mailto:hdzhang@szu.edu.cn">联系我</a>加入！</span>
+      <span class="news-icon news-icon--recruit" aria-hidden="true">📣</span>
+      <div class="news-text" style="min-width:0">
+          
+          <b>招生（2026 级）：</b>目前仍有 2026 级研究生名额，欢迎对<b>智能体</b>、<b>具身智能</b>、<b>强化学习</b>、<b>AI4Science</b> 感兴趣的同学<a href="mailto:hdzhang@szu.edu.cn">联系我</a>加入！
+          
+        </div>
     </div>
-
+    
     <div class="news-item">
       <span class="news-date">2026.9</span>
-      <span class="news-text">关于自然语言查询 NoSQL 数据库的论文被 <b>ICDE 2027</b> 接收！</span>
+      <span class="news-icon" aria-hidden="true">📄</span>
+      <div class="news-text" style="min-width:0">
+          
+          关于自然语言查询 NoSQL 数据库的论文被 <b>ICDE 2027</b> 接收！
+          
+        </div>
     </div>
     
     <div class="news-item">
       <span class="news-date">2026.5</span>
-      <span class="news-text">两篇长文被 <b>KDD</b> 2026 接收，两篇长文被 <b>IJCAI-ECAI</b> 2026 接收！</span>
+      <span class="news-icon" aria-hidden="true">📄</span>
+      <div class="news-text" style="min-width:0">
+          
+          两篇长文被 <b>KDD</b> 2026 接收，两篇长文被 <b>IJCAI-ECAI</b> 2026 接收！
+          
+        </div>
     </div>
     
     <div class="news-item">
       <span class="news-date">2026.2</span>
-      <span class="news-text">与南京大学<a href="https://hjxy.nju.edu.cn/szdw/hjghyglx/js/20240119/i259453.html">马林</a>教授团队合著的一篇论文被 <b>Nature Food</b> 接收！</span>
-    </div>
-    
-    <div class="news-item">
-      <span class="news-date">2025.4</span>
-      <span class="news-text">三篇长文和一篇 demo 论文被 <b>IJCAI</b> 2025 接收！</span>
-    </div>
-    
-    <div class="news-item">
-      <span class="news-date">2025.4</span>
-      <span class="news-text">两篇长文和一篇 demo 论文被 <b>ICDE</b> 2025 接收</span>
-    </div>
-    
-    <div class="news-item">
-      <span class="news-date">2025.1</span>
-      <span class="news-text">获深圳大学计算机与软件学院卓越系主任称号</span>
-    </div>
-    
-    <div class="news-item">
-      <span class="news-date">2024.12</span>
-      <span class="news-text">受邀担任 <b>IJCAI</b> 2025 领域主席（Area Chair）</span>
+      <span class="news-icon" aria-hidden="true">📄</span>
+      <div class="news-text" style="min-width:0">
+          
+          与南京大学<a href="https://hjxy.nju.edu.cn/szdw/hjghyglx/js/20240119/i259453.html">马林</a>教授团队合著的一篇论文被 <b>Nature Food</b> 接收！
+          
+        </div>
     </div>
     
   </div>
@@ -192,165 +256,365 @@ CCF 人工智能与模式识别专委委员、CCF 物联网专委委员。
   <details>
     <summary>更多动态…</summary>
     <div class="news-list">
-
+      
+      <div class="news-item">
+        <span class="news-date">2025.4</span>
+        <span class="news-icon" aria-hidden="true">📄</span>
+        <div class="news-text" style="min-width:0">
+          
+          三篇长文和一篇 demo 论文被 <b>IJCAI</b> 2025 接收！
+          
+        </div>
+      </div>
+      
+      <div class="news-item">
+        <span class="news-date">2025.4</span>
+        <span class="news-icon" aria-hidden="true">📄</span>
+        <div class="news-text" style="min-width:0">
+          
+          两篇长文和一篇 demo 论文被 <b>ICDE</b> 2025 接收
+          
+        </div>
+      </div>
+      
+      <div class="news-item">
+        <span class="news-date">2025.1</span>
+        <span class="news-icon" aria-hidden="true">🏆</span>
+        <div class="news-text" style="min-width:0">
+          
+          获深圳大学计算机与软件学院卓越系主任称号
+          
+        </div>
+      </div>
+      
+      <div class="news-item">
+        <span class="news-date">2024.12</span>
+        <span class="news-icon" aria-hidden="true">📌</span>
+        <div class="news-text" style="min-width:0">
+          
+          受邀担任 <b>IJCAI</b> 2025 领域主席（Area Chair）
+          
+        </div>
+      </div>
+      
       <div class="news-item">
         <span class="news-date">2024.11</span>
-        <span class="news-text">我们的论文《Towards Robustness of Text-to-Visualization Translation against Lexical and Phrasal Variability》被 <b>ICDE</b> 2025 接收</span>
+        <span class="news-icon" aria-hidden="true">📄</span>
+        <div class="news-text" style="min-width:0">
+          
+          我们的论文《Towards Robustness of Text-to-Visualization Translation against Lexical and Phrasal Variability》被 <b>ICDE</b> 2025 接收
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2024.10</span>
-        <span class="news-text">获广东省人工智能产业协会科学技术奖一等奖</span>
+        <span class="news-icon" aria-hidden="true">🏆</span>
+        <div class="news-text" style="min-width:0">
+          
+          获广东省人工智能产业协会科学技术奖一等奖
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2024.10</span>
-        <span class="news-text">获深圳大学"名师讲座"优秀主讲人一等奖</span>
+        <span class="news-icon" aria-hidden="true">🏆</span>
+        <div class="news-text" style="min-width:0">
+          
+          获深圳大学"名师讲座"优秀主讲人一等奖
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2023.12</span>
-        <span class="news-text">获腾讯益友奖</span>
+        <span class="news-icon" aria-hidden="true">🏆</span>
+        <div class="news-text" style="min-width:0">
+          
+          获腾讯益友奖
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2023.12</span>
-        <span class="news-text">我们的 Demo 论文《FeVisQA: Free-Form Question Answering over Data Visualization》被 <b>ICDE</b> 2024 Demo Track 接收</span>
+        <span class="news-icon" aria-hidden="true">📄</span>
+        <div class="news-text" style="min-width:0">
+          
+          我们的 Demo 论文《FeVisQA: Free-Form Question Answering over Data Visualization》被 <b>ICDE</b> 2024 Demo Track 接收
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2023.11</span>
-        <span class="news-text">受邀担任 <b>BIBM</b> 2023 分论坛主席</span>
+        <span class="news-icon" aria-hidden="true">📌</span>
+        <div class="news-text" style="min-width:0">
+          
+          受邀担任 <b>BIBM</b> 2023 分论坛主席
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2023.10</span>
-        <span class="news-text">获深圳大学"名师进中学"优秀主讲人二等奖</span>
+        <span class="news-icon" aria-hidden="true">🏆</span>
+        <div class="news-text" style="min-width:0">
+          
+          获深圳大学"名师进中学"优秀主讲人二等奖
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2023.10</span>
-        <span class="news-text">我们的论文《Integrating Automated Knowledge Extraction with Large Language Models for Explainable Medical Decision-Making》被 <b>BIBM</b> 2023 接收</span>
+        <span class="news-icon" aria-hidden="true">📄</span>
+        <div class="news-text" style="min-width:0">
+          
+          我们的论文《Integrating Automated Knowledge Extraction with Large Language Models for Explainable Medical Decision-Making》被 <b>BIBM</b> 2023 接收
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2023.7</span>
-        <span class="news-text">受邀在深圳华南金融董事联合会（SCFEA）年会作学术报告</span>
+        <span class="news-icon" aria-hidden="true">📌</span>
+        <div class="news-text" style="min-width:0">
+          
+          受邀在深圳华南金融董事联合会（SCFEA）年会作学术报告
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2023.4</span>
-        <span class="news-text">受邀担任 <b>ICDE</b> 2023 分论坛主席</span>
+        <span class="news-icon" aria-hidden="true">📌</span>
+        <div class="news-text" style="min-width:0">
+          
+          受邀担任 <b>ICDE</b> 2023 分论坛主席
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2023.4</span>
-        <span class="news-text">受邀担任 <b>AAAI</b> 2023 分论坛主席</span>
+        <span class="news-icon" aria-hidden="true">📌</span>
+        <div class="news-text" style="min-width:0">
+          
+          受邀担任 <b>AAAI</b> 2023 分论坛主席
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2022.11</span>
-        <span class="news-text">我们关于面向数据标注的分层众包的论文被 <b>ICDE</b> 2023 接收</span>
+        <span class="news-icon" aria-hidden="true">📄</span>
+        <div class="news-text" style="min-width:0">
+          
+          我们关于面向数据标注的分层众包的论文被 <b>ICDE</b> 2023 接收
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2022.11</span>
-        <span class="news-text">获深圳大学优秀本科教师奖</span>
+        <span class="news-icon" aria-hidden="true">🏆</span>
+        <div class="news-text" style="min-width:0">
+          
+          获深圳大学优秀本科教师奖
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2022.8</span>
-        <span class="news-text">祝贺课题组梁霈柔、谭晓峰、陈敏涵同学获第 15 届中国大学生计算机设计大赛全国总决赛二等奖</span>
+        <span class="news-icon" aria-hidden="true">🏆</span>
+        <div class="news-text" style="min-width:0">
+          
+          祝贺课题组梁霈柔、谭晓峰、陈敏涵同学获第 15 届中国大学生计算机设计大赛全国总决赛二等奖
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2022.5</span>
-        <span class="news-text">祝贺课题组梁霈柔、何承伟、肖良丘同学获 2022 年美国大学生数学建模竞赛 Finalist 提名奖</span>
+        <span class="news-icon" aria-hidden="true">🏆</span>
+        <div class="news-text" style="min-width:0">
+          
+          祝贺课题组梁霈柔、何承伟、肖良丘同学获 2022 年美国大学生数学建模竞赛 Finalist 提名奖
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2022</span>
-        <span class="news-text">获高校教师教学创新大赛深圳大学校赛二等奖</span>
+        <span class="news-icon" aria-hidden="true">🏆</span>
+        <div class="news-text" style="min-width:0">
+          
+          获高校教师教学创新大赛深圳大学校赛二等奖
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2021.12</span>
-        <span class="news-text">我们关于上下文知识增强的任务型对话策略学习<a href="https://ojs.aaai.org/index.php/AAAI/article/view/21421">论文</a>被 <b>AAAI</b> 2022 接收（录用率 15%）。<a href="https://github.com/ResearchGroupHdZhang/DPL_AAAI22">代码</a></span>
+        <span class="news-icon" aria-hidden="true">📄</span>
+        <div class="news-text" style="min-width:0">
+          
+          我们关于上下文知识增强的任务型对话策略学习<a href="https://ojs.aaai.org/index.php/AAAI/article/view/21421">论文</a>被 <b>AAAI</b> 2022 接收（录用率 15%）。<a href="https://github.com/ResearchGroupHdZhang/DPL_AAAI22">代码</a>
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2021.8</span>
-        <span class="news-text">我们关于突发性感知网页搜索分析的论文被 <b>TKDE</b> 接收</span>
+        <span class="news-icon" aria-hidden="true">📄</span>
+        <div class="news-text" style="min-width:0">
+          
+          我们关于突发性感知网页搜索分析的论文被 <b>TKDE</b> 接收
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2021.7</span>
-        <span class="news-text">受邀担任香港科技大学百万创业<a href="https://mp.weixin.qq.com/s/XFbXyrjN7QriaaXtfsDwzQ">大赛</a>特邀指导教师</span>
+        <span class="news-icon" aria-hidden="true">📌</span>
+        <div class="news-text" style="min-width:0">
+          
+          受邀担任香港科技大学百万创业<a href="https://mp.weixin.qq.com/s/XFbXyrjN7QriaaXtfsDwzQ">大赛</a>特邀指导教师
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2021.6</span>
-        <span class="news-text">受邀担任 <a href="https://iceci-conference.eai-conferences.org/2021/call-for-papers/">EAI ICECI 2021</a> 组织主席</span>
+        <span class="news-icon" aria-hidden="true">📌</span>
+        <div class="news-text" style="min-width:0">
+          
+          受邀担任 <a href="https://iceci-conference.eai-conferences.org/2021/call-for-papers/">EAI ICECI 2021</a> 组织主席
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2021.5</span>
-        <span class="news-text">我们关于众包辅助最佳路径选择的<a href="https://ieeexplore.ieee.org/abstract/document/9428574">论文</a>被 <b>TKDE</b> 接收</span>
+        <span class="news-icon" aria-hidden="true">📄</span>
+        <div class="news-text" style="min-width:0">
+          
+          我们关于众包辅助最佳路径选择的<a href="https://ieeexplore.ieee.org/abstract/document/9428574">论文</a>被 <b>TKDE</b> 接收
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2021.4</span>
-        <span class="news-text">获深圳大学优秀教学奖</span>
+        <span class="news-icon" aria-hidden="true">🏆</span>
+        <div class="news-text" style="min-width:0">
+          
+          获深圳大学优秀教学奖
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2021.1</span>
-        <span class="news-text">在 <b>IJCAI</b> 首届机器智能测试竞赛 MAIQ 中夺得 Verbal、Diagram 双赛道冠军</span>
+        <span class="news-icon" aria-hidden="true">🏆</span>
+        <div class="news-text" style="min-width:0">
+          
+          在 <b>IJCAI</b> 首届机器智能测试竞赛 MAIQ 中夺得 Verbal、Diagram 双赛道冠军
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2021.1</span>
-        <span class="news-text">我们关于对抗式驾驶风格表征学习的<a href="https://link.springer.com/chapter/10.1007%2F978-3-030-73194-6_33">论文</a>被 <b>DASFAA</b> 接收</span>
+        <span class="news-icon" aria-hidden="true">📄</span>
+        <div class="news-text" style="min-width:0">
+          
+          我们关于对抗式驾驶风格表征学习的<a href="https://link.springer.com/chapter/10.1007%2F978-3-030-73194-6_33">论文</a>被 <b>DASFAA</b> 接收
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2020.12</span>
-        <span class="news-text">受邀于 2020 年 12 月在澳门大学第一届语言学研讨会作学术报告，题为《Leveraging Human Intelligence in Machine Learning for NLP》</span>
+        <span class="news-icon" aria-hidden="true">🎤</span>
+        <div class="news-text" style="min-width:0">
+          
+          受邀于 2020 年 12 月在澳门大学第一届语言学研讨会作学术报告，题为《Leveraging Human Intelligence in Machine Learning for NLP》
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2020.11</span>
-        <span class="news-text">受邀担任 <b>IJCAI</b> 2021 资深程序委员会委员</span>
+        <span class="news-icon" aria-hidden="true">📌</span>
+        <div class="news-text" style="min-width:0">
+          
+          受邀担任 <b>IJCAI</b> 2021 资深程序委员会委员
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2020.9</span>
-        <span class="news-text">我们关于众包清洗不确定性数据的<a href="https://ieeexplore.ieee.org/document/9210063">论文</a>被 <b>TKDE</b> 接收</span>
+        <span class="news-icon" aria-hidden="true">📄</span>
+        <div class="news-text" style="min-width:0">
+          
+          我们关于众包清洗不确定性数据的<a href="https://ieeexplore.ieee.org/document/9210063">论文</a>被 <b>TKDE</b> 接收
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2020.8</span>
-        <span class="news-text">受邀担任 <b>AAAI</b> 2021、<b>EMNLP</b> 2021、<b>NeurIPS</b> 2021、<b>ACL/IJCNLP</b> 2021 程序委员会委员</span>
+        <span class="news-icon" aria-hidden="true">📌</span>
+        <div class="news-text" style="min-width:0">
+          
+          受邀担任 <b>AAAI</b> 2021、<b>EMNLP</b> 2021、<b>NeurIPS</b> 2021、<b>ACL/IJCNLP</b> 2021 程序委员会委员
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2019.10</span>
-        <span class="news-text">我们关于游戏博弈中深度学习的论文被 <b>AAAI</b> 2020 接收</span>
+        <span class="news-icon" aria-hidden="true">📄</span>
+        <div class="news-text" style="min-width:0">
+          
+          我们关于游戏博弈中深度学习的论文被 <b>AAAI</b> 2020 接收
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2019.8</span>
-        <span class="news-text">受邀担任 <b>AAAI</b> 2020、<b>IJCAI</b> 2020 程序委员会委员</span>
+        <span class="news-icon" aria-hidden="true">📌</span>
+        <div class="news-text" style="min-width:0">
+          
+          受邀担任 <b>AAAI</b> 2020、<b>IJCAI</b> 2020 程序委员会委员
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2018.11</span>
-        <span class="news-text">我们关于机器智能 IQ 测试的论文被 <b>IJCAI</b> 2019 接收</span>
+        <span class="news-icon" aria-hidden="true">📄</span>
+        <div class="news-text" style="min-width:0">
+          
+          我们关于机器智能 IQ 测试的论文被 <b>IJCAI</b> 2019 接收
+          
+        </div>
       </div>
       
       <div class="news-item">
         <span class="news-date">2018.10</span>
-        <span class="news-text">受邀担任 <b>AAAI</b> 2019、<b>IJCAI</b> 2019 程序委员会委员</span>
+        <span class="news-icon" aria-hidden="true">📌</span>
+        <div class="news-text" style="min-width:0">
+          
+          受邀担任 <b>AAAI</b> 2019、<b>IJCAI</b> 2019 程序委员会委员
+          
+        </div>
       </div>
       
     </div>
@@ -1088,7 +1352,7 @@ CCF 人工智能与模式识别专委委员、CCF 物联网专委委员。
     </main>
 
     <footer class="footer">
-        <p>&copy; 2026 Dr. Haodi Zhang | Last updated: 2026-11-26 | <a href="mailto:hdzhang@szu.edu.cn">hdzhang@szu.edu.cn</a></p>
+        <p>&copy; 2026 Dr. Haodi Zhang | Last updated: 2026-12-04 | <a href="mailto:hdzhang@szu.edu.cn">hdzhang@szu.edu.cn</a></p>
     </footer>
 
     <script>
